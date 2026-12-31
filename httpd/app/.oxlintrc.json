@@ -25,7 +25,8 @@
     // 关闭以保持门禁等价。若要启用，先单独清理存量代码。
     "react/jsx-key": "off",
     "react/immutability": "off",
-    "react/set-state-in-effect": "off"
+    "react/set-state-in-effect": "off",
+    "react/refs": "off"
   },
   "overrides": [
     {
